@@ -15,7 +15,7 @@ Description: Predicts whether a breast mass is malignant ("M") or benign ("B")
     diagnostic tool.
 License: MIT + file LICENSE
 URL: https://github.com/Runlin-Xu/BreastCancerFNA,
-    https://xurunlin24.shinyapps.io/bio215-breast-cancer/
+    https://xjtlu-bio215-group20.shinyapps.io/bio215-group20/
 BugReports: https://github.com/Runlin-Xu/BreastCancerFNA/issues
 Depends: 
     R (>= 4.1.0)
