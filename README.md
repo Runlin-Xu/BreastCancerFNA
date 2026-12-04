@@ -12,7 +12,7 @@ dimension), each summarised as `_mean`, `_se` (standard error) and
 `_worst`.
 
 The package contains the same fitted model as the project’s Shiny
-website: <https://xurunlin24.shinyapps.io/bio215-breast-cancer/>
+website: <https://xjtlu-bio215-group20.shinyapps.io/bio215-group20/>
 
 > **Disclaimer:** for teaching and research only. The model is not a
 > clinically validated diagnostic tool and must not be used for medical
